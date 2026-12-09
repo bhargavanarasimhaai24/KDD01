@@ -1,0 +1,4 @@
+project_city,record_count,stations,pollutants,first_timestamp,last_timestamp
+Bengaluru,140815,3,3,2023-01-01,2024-12-31 23:00:00
+Chennai,146218,3,3,2023-01-01,2024-12-31 23:00:00
+Hyderabad,139229,3,3,2023-01-01,2024-12-31 23:00:00

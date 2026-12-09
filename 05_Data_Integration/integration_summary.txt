@@ -1,0 +1,55 @@
+===========================================================================
+URBAN AIR QUALITY - DATA INTEGRATION SUMMARY
+===========================================================================
+
+Initial measurement records: 426,262
+Available metadata records: 39
+Selected stations: 9
+Matched records: 426,262
+Unmatched records: 0
+Final integrated records: 426,262
+Data retention: 100.00%
+Duplicate measurement keys: 0
+Metadata city mismatches: 0
+Potential outliers retained: 14,414
+
+METADATA COMPLETENESS
+---------------------------------------------------------------------------
+station_id: 0 missing station values
+station_name: 0 missing station values
+metadata_city: 0 missing station values
+state: 0 missing station values
+latitude: 0 missing station values
+longitude: 0 missing station values
+
+CITY-WISE RECORD DISTRIBUTION
+---------------------------------------------------------------------------
+Chennai: 146,218 records
+Bengaluru: 140,815 records
+Hyderabad: 139,229 records
+
+INTEGRATION METHOD
+---------------------------------------------------------------------------
+Join type: Left join
+Join key: station_id
+Relationship: Many-to-one
+Original measurement records preserved.
+Potential outliers preserved.
+
+FINAL DATASET COLUMNS
+---------------------------------------------------------------------------
+project_city
+state
+station_id
+station_name
+latitude
+longitude
+metadata_city
+date
+collected_at
+parameter_name
+unit
+value
+outlier_flag
+outlier_lower_bound
+outlier_upper_bound

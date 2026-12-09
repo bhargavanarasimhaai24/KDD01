@@ -1,0 +1,66 @@
+AIR QUALITY DATASET SUMMARY
+=================================================================
+File: C:\Users\kbhar\Downloads\KDD01\02_Raw_Data\all_cities_raw.csv
+Rows: 426,262
+Columns: 6
+Memory usage: 103.11 MB
+
+COLUMNS AND DATA TYPES
+-----------------------------------------------------------------
+station_id: str
+parameter_name: str
+unit: str
+collected_at: datetime64[us]
+value: float64
+project_city: str
+
+DATE COVERAGE
+-----------------------------------------------------------------
+First timestamp: 2023-01-01 00:00:00
+Last timestamp:  2024-12-31 23:00:00
+Invalid/missing timestamps: 0
+
+CITIES
+-----------------------------------------------------------------
+Chennai: 146,218 records
+Bengaluru: 140,815 records
+Hyderabad: 139,229 records
+
+POLLUTANTS
+-----------------------------------------------------------------
+NO2: 142,597 records
+PM10: 142,276 records
+PM2.5: 141,389 records
+
+STATIONS
+-----------------------------------------------------------------
+Unique stations: 9
+site_5363: 50,543 records
+site_288: 48,724 records
+site_1553: 48,316 records
+site_251: 47,885 records
+site_262: 47,467 records
+site_306: 46,951 records
+site_1558: 46,577 records
+site_162: 45,922 records
+site_199: 43,877 records
+
+NUMERIC VALUE SUMMARY
+-----------------------------------------------------------------
+count    426262.000000
+mean         41.731123
+std          42.392788
+min           0.010000
+25%          15.000000
+50%          28.750000
+75%          55.420000
+max         999.990000
+
+RECORD COUNTS BY CITY AND POLLUTANT
+-----------------------------------------------------------------
+parameter_name     NO2    PM10   PM2.5     All
+project_city                                  
+Bengaluru        45935   47515   47365  140815
+Chennai          49902   48573   47743  146218
+Hyderabad        46760   46188   46281  139229
+All             142597  142276  141389  426262

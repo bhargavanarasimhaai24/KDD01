@@ -1,0 +1,10 @@
+station_id,station_name,project_city,state,latitude,longitude
+site_1553,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,Karnataka,12.951913,77.539784
+site_1558,"Silk Board, Bengaluru - KSPCB",Bengaluru,Karnataka,12.917348,77.622813
+site_162,"BTM Layout, Bengaluru - CPCB",Bengaluru,Karnataka,12.9135218,77.5950804
+site_288,"Velachery Res. Area, Chennai - CPCB",Chennai,Tamil Nadu,13.0052189,80.2398125
+site_306,"Manali, Chennai - CPCB",Chennai,Tamil Nadu,13.164544,80.26285
+site_5363,"Perungudi, Chennai - TNPCB",Chennai,Tamil Nadu,12.9533,80.2357
+site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,Telangana,17.518,78.383
+site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,Telangana,17.5184,78.278777
+site_262,"Central University, Hyderabad - TSPCB",Hyderabad,Telangana,17.460103,78.334361

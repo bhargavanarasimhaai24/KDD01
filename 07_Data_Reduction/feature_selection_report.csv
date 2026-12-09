@@ -1,0 +1,45 @@
+feature_name,category,decision,reason
+project_city,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+state,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+station_id,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+station_name,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+latitude,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+longitude,Geographical,Retained,"Retained for station identification, geographical analysis and warehousing"
+date,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+year,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+month,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+day,Auxiliary or redundant,Removed,Derivable from the date column
+day_of_week,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+is_weekend,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+season,Temporal,Retained,"Retained for temporal analysis, OLAP and sequential pattern mining"
+pm25_mean,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm25_max,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm25_min,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm25_std,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm25_valid_hours,Auxiliary or redundant,Removed,Used during record selection; preserved in transformed dataset
+pm25_missing_hours,Auxiliary or redundant,Removed,Derivable from 24 minus valid hours
+pm25_coverage_percent,Auxiliary or redundant,Removed,Derivable from valid hours; overall average coverage retained
+pm25_outlier_count,Auxiliary or redundant,Removed,Pollutant-specific count preserved in transformed dataset; total count retained
+pm25_is_valid,Auxiliary or redundant,Removed,Constant True after valid-record selection
+pm10_mean,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm10_max,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm10_min,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm10_std,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+pm10_valid_hours,Auxiliary or redundant,Removed,Used during record selection; preserved in transformed dataset
+pm10_missing_hours,Auxiliary or redundant,Removed,Derivable from 24 minus valid hours
+pm10_coverage_percent,Auxiliary or redundant,Removed,Derivable from valid hours; overall average coverage retained
+pm10_outlier_count,Auxiliary or redundant,Removed,Pollutant-specific count preserved in transformed dataset; total count retained
+pm10_is_valid,Auxiliary or redundant,Removed,Constant True after valid-record selection
+no2_mean,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+no2_max,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+no2_min,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+no2_std,Pollutant statistics,Retained,Retained as interpretable pollution concentration statistics
+no2_valid_hours,Auxiliary or redundant,Removed,Used during record selection; preserved in transformed dataset
+no2_missing_hours,Auxiliary or redundant,Removed,Derivable from 24 minus valid hours
+no2_coverage_percent,Auxiliary or redundant,Removed,Derivable from valid hours; overall average coverage retained
+no2_outlier_count,Auxiliary or redundant,Removed,Pollutant-specific count preserved in transformed dataset; total count retained
+no2_is_valid,Auxiliary or redundant,Removed,Constant True after valid-record selection
+valid_pollutant_count,Auxiliary or redundant,Removed,Constant 3 after record selection
+all_pollutants_valid,Auxiliary or redundant,Removed,Constant True after record selection
+total_outlier_count,Data quality,Retained,Retained for data quality monitoring
+average_coverage_percent,Data quality,Retained,Retained for data quality monitoring

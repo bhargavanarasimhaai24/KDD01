@@ -1,0 +1,7 @@
+column,missing_count,missing_percent,data_type
+station_id,0,0.0,str
+parameter_name,0,0.0,str
+unit,0,0.0,str
+collected_at,0,0.0,datetime64[us]
+value,0,0.0,float64
+project_city,0,0.0,str

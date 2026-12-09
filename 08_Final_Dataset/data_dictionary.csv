@@ -1,0 +1,45 @@
+feature_name,category,data_type,unit,description,recommended_usage,in_main_dataset,in_complete_calendar,in_station_dimension,main_dataset_missing_values,calendar_missing_values
+project_city,Geographical,Categorical,-,City associated with the monitoring station,City-wise analysis and OLAP,Yes,Yes,Yes,0,0
+state,Geographical,Categorical,-,Indian state containing the monitoring station,Geographical analysis,Yes,Yes,Yes,0,0
+station_id,Geographical,String,-,Unique monitoring station identifier,Primary identifier and warehouse join key,Yes,Yes,Yes,0,0
+station_name,Geographical,String,-,Name of the air quality monitoring station,Station identification and visualization,Yes,Yes,Yes,0,0
+latitude,Geographical,Float,Degrees,Geographical latitude of monitoring station,Maps and spatial analysis,Yes,Yes,Yes,0,0
+longitude,Geographical,Float,Degrees,Geographical longitude of monitoring station,Maps and spatial analysis,Yes,Yes,Yes,0,0
+date,Temporal,Date,YYYY-MM-DD,Local calendar date of daily aggregation,Time-series analysis and sequence construction,Yes,Yes,No,0,0
+year,Temporal,Integer,-,Calendar year,Year-wise aggregation,Yes,Yes,No,0,0
+month,Temporal,Integer,1-12,Calendar month,Monthly pollution pattern analysis,Yes,Yes,No,0,0
+day,Temporal,Integer,1-31,Day of the month,Calendar analysis,No,Yes,No,Not applicable,0
+day_of_week,Temporal,Categorical,-,Name of the weekday,Weekly pollution pattern analysis,Yes,Yes,No,0,0
+is_weekend,Temporal,Integer,0 or 1,"1 for Saturday or Sunday, otherwise 0",Weekday versus weekend comparison,Yes,Yes,No,0,0
+season,Temporal,Categorical,-,Common calendar-based seasonal category,Seasonal pollution analysis,Yes,Yes,No,0,0
+pm25_mean,Pollutant statistics,Float,µg/m³,PM2.5: Arithmetic mean of available hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,905
+pm25_max,Pollutant statistics,Float,µg/m³,PM2.5: Maximum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,905
+pm25_min,Pollutant statistics,Float,µg/m³,PM2.5: Minimum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,905
+pm25_std,Pollutant statistics,Float,µg/m³,PM2.5: Sample standard deviation of hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,905
+pm25_valid_hours,Data quality,Integer,Hours,Number of distinct observed hours for PM2.5,Daily coverage validation,No,Yes,No,Not applicable,0
+pm25_missing_hours,Data quality,Integer,Hours,24 minus available hourly observations for PM2.5,Missing observation analysis,No,Yes,No,Not applicable,0
+pm25_coverage_percent,Data quality,Float,%,Percentage of available hourly observations for PM2.5,Data completeness analysis,No,Yes,No,Not applicable,0
+pm25_outlier_count,Data quality,Integer,Count,Number of IQR-flagged hourly readings for PM2.5,Outlier auditing,No,Yes,No,Not applicable,0
+pm25_is_valid,Data quality,Boolean,-,True when PM2.5 has at least 18 observed hours,Daily pollutant validity checking,No,Yes,No,Not applicable,0
+pm10_mean,Pollutant statistics,Float,µg/m³,PM10: Arithmetic mean of available hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,844
+pm10_max,Pollutant statistics,Float,µg/m³,PM10: Maximum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,844
+pm10_min,Pollutant statistics,Float,µg/m³,PM10: Minimum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,844
+pm10_std,Pollutant statistics,Float,µg/m³,PM10: Sample standard deviation of hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,844
+pm10_valid_hours,Data quality,Integer,Hours,Number of distinct observed hours for PM10,Daily coverage validation,No,Yes,No,Not applicable,0
+pm10_missing_hours,Data quality,Integer,Hours,24 minus available hourly observations for PM10,Missing observation analysis,No,Yes,No,Not applicable,0
+pm10_coverage_percent,Data quality,Float,%,Percentage of available hourly observations for PM10,Data completeness analysis,No,Yes,No,Not applicable,0
+pm10_outlier_count,Data quality,Integer,Count,Number of IQR-flagged hourly readings for PM10,Outlier auditing,No,Yes,No,Not applicable,0
+pm10_is_valid,Data quality,Boolean,-,True when PM10 has at least 18 observed hours,Daily pollutant validity checking,No,Yes,No,Not applicable,0
+no2_mean,Pollutant statistics,Float,µg/m³,NO2: Arithmetic mean of available hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,834
+no2_max,Pollutant statistics,Float,µg/m³,NO2: Maximum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,834
+no2_min,Pollutant statistics,Float,µg/m³,NO2: Minimum observed hourly concentration,Pollution analysis and candidate mining feature,Yes,Yes,No,0,834
+no2_std,Pollutant statistics,Float,µg/m³,NO2: Sample standard deviation of hourly readings,Pollution analysis and candidate mining feature,Yes,Yes,No,0,834
+no2_valid_hours,Data quality,Integer,Hours,Number of distinct observed hours for NO2,Daily coverage validation,No,Yes,No,Not applicable,0
+no2_missing_hours,Data quality,Integer,Hours,24 minus available hourly observations for NO2,Missing observation analysis,No,Yes,No,Not applicable,0
+no2_coverage_percent,Data quality,Float,%,Percentage of available hourly observations for NO2,Data completeness analysis,No,Yes,No,Not applicable,0
+no2_outlier_count,Data quality,Integer,Count,Number of IQR-flagged hourly readings for NO2,Outlier auditing,No,Yes,No,Not applicable,0
+no2_is_valid,Data quality,Boolean,-,True when NO2 has at least 18 observed hours,Daily pollutant validity checking,No,Yes,No,Not applicable,0
+valid_pollutant_count,Data quality,Integer,0-3,Number of pollutants satisfying minimum coverage,Daily record quality checking,No,Yes,No,Not applicable,0
+all_pollutants_valid,Data quality,Boolean,-,True when all three pollutants satisfy minimum coverage,Complete-case selection,No,Yes,No,Not applicable,0
+total_outlier_count,Data quality,Integer,Count,Total IQR-flagged hourly readings across three pollutants,Outlier auditing,Yes,Yes,No,0,0
+average_coverage_percent,Data quality,Float,%,Mean hourly coverage percentage across three pollutants,Overall daily completeness analysis,Yes,Yes,No,0,0

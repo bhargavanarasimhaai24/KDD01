@@ -1,0 +1,10 @@
+operation,count
+Missing or invalid records removed,0
+Unwanted pollutant records removed,0
+Negative or non-finite readings removed,0
+Exact duplicates removed,0
+Duplicate measurement keys removed,0
+Potential outliers flagged and retained,14414
+Initial records,426262
+Total records removed,0
+Final records,426262

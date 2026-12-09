@@ -1,0 +1,127 @@
+===========================================================================
+URBAN AIR QUALITY - DATA REDUCTION SUMMARY
+===========================================================================
+
+RECORD REDUCTION
+---------------------------------------------------------------------------
+Initial records: 6,579
+Final records: 5,251
+Excluded records: 1,328
+Record retention: 79.81%
+Record reduction: 20.19%
+Fully missing station-days: 149
+Partially available excluded days: 1,179
+
+FEATURE REDUCTION
+---------------------------------------------------------------------------
+Initial features: 44
+Final features: 26
+Removed features: 18
+Feature retention: 59.09%
+Feature reduction: 40.91%
+
+OVERALL DATASET REDUCTION
+---------------------------------------------------------------------------
+Initial shape: 6579 x 44
+Final shape: 5251 x 26
+Initial table cells: 289,476
+Final table cells: 136,526
+Table cell reduction: 52.84%
+
+OUTLIER ACCOUNTING
+---------------------------------------------------------------------------
+Initial flagged hourly readings: 14,414
+Flagged readings in retained days: 12,365
+Flagged readings in excluded days: 2,049
+No records removed solely because of outlier flags.
+
+CITY-WISE REDUCTION
+---------------------------------------------------------------------------
+              initial_records  retained_records  excluded_records  retention_percent
+project_city                                                                        
+Bengaluru                2193              1708               485              77.88
+Chennai                  2193              1851               342              84.40
+Hyderabad                2193              1692               501              77.15
+
+STATION-WISE REDUCTION
+---------------------------------------------------------------------------
+                                                                     initial_records  retained_records  excluded_records  retention_percent
+project_city station_id station_name                                                                                                       
+Bengaluru    site_1553  Bapuji Nagar, Bengaluru - KSPCB                          731               612               119              83.72
+             site_1558  Silk Board, Bengaluru - KSPCB                            731               527               204              72.09
+             site_162   BTM Layout, Bengaluru - CPCB                             731               569               162              77.84
+Chennai      site_288   Velachery Res. Area, Chennai - CPCB                      731               611               120              83.58
+             site_306   Manali, Chennai - CPCB                                   731               569               162              77.84
+             site_5363  Perungudi, Chennai - TNPCB                               731               671                60              91.79
+Hyderabad    site_199   Bollaram Industrial Area, Hyderabad - TSPCB              731               502               229              68.67
+             site_251   ICRISAT Patancheru, Hyderabad - TSPCB                    731               604               127              82.63
+             site_262   Central University, Hyderabad - TSPCB                    731               586               145              80.16
+
+FINAL DATA VALIDATION
+---------------------------------------------------------------------------
+Missing values: 0
+Duplicate station-date keys: 0
+Monitoring stations: 9
+Cities: 3
+
+SELECTED FEATURES
+---------------------------------------------------------------------------
+project_city
+state
+station_id
+station_name
+latitude
+longitude
+date
+year
+month
+day_of_week
+is_weekend
+season
+pm25_mean
+pm25_max
+pm25_min
+pm25_std
+pm10_mean
+pm10_max
+pm10_min
+pm10_std
+no2_mean
+no2_max
+no2_min
+no2_std
+average_coverage_percent
+total_outlier_count
+
+REMOVED FEATURES
+---------------------------------------------------------------------------
+day
+pm25_valid_hours
+pm25_missing_hours
+pm25_coverage_percent
+pm25_outlier_count
+pm25_is_valid
+pm10_valid_hours
+pm10_missing_hours
+pm10_coverage_percent
+pm10_outlier_count
+pm10_is_valid
+no2_valid_hours
+no2_missing_hours
+no2_coverage_percent
+no2_outlier_count
+no2_is_valid
+valid_pollutant_count
+all_pollutants_valid
+
+REDUCTION DECISIONS
+---------------------------------------------------------------------------
+1. Complete-case selection based on daily coverage.
+2. Minimum 18 valid hours per pollutant.
+3. Domain-based feature selection.
+4. No missing-value imputation.
+5. No PCA or feature projection.
+6. No automatic outlier removal.
+7. Original transformed dataset preserved.
+8. Excluded records saved for traceability.
+9. Full calendar grid remains available for sequential pattern mining.

@@ -1,0 +1,55 @@
+===========================================================================
+URBAN AIR QUALITY - DATA CLEANING SUMMARY
+===========================================================================
+
+Initial records: 426,262
+Final records: 426,262
+Records removed: 0
+Data retention: 100.00%
+
+Missing/invalid records removed: 0
+Unwanted pollutants removed: 0
+Negative/non-finite readings removed: 0
+Exact duplicates removed: 0
+Duplicate measurement keys removed: 0
+Potential outliers retained: 14,414
+
+OUTLIER STATISTICS
+---------------------------------------------------------------------------
+
+Pollutant: PM2.5
+Q1: 16.25
+Q3: 41.00
+IQR: 24.75
+Lower bound: -20.88
+Upper bound: 78.12
+Potential outliers: 5,020
+Percentage: 3.55%
+
+Pollutant: PM10
+Q1: 40.25
+Q3: 96.75
+IQR: 56.50
+Lower bound: -44.50
+Upper bound: 181.50
+Potential outliers: 2,709
+Percentage: 1.90%
+
+Pollutant: NO2
+Q1: 8.62
+Q3: 24.59
+IQR: 15.97
+Lower bound: -15.33
+Upper bound: 48.55
+Potential outliers: 6,685
+Percentage: 4.69%
+
+CLEANING DECISIONS
+---------------------------------------------------------------------------
+1. No missing-value imputation performed.
+2. Potential outliers retained and flagged.
+3. Original raw dataset preserved.
+4. Timestamps standardized to Indian Standard Time.
+5. Daily date column created for aggregation.
+6. Final measurement keys validated.
+7. Pollutant units checked for consistency.

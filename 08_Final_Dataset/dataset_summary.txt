@@ -1,0 +1,103 @@
+===========================================================================
+URBAN AIR QUALITY - FINAL DATASET SUMMARY
+===========================================================================
+
+PROJECT INFORMATION
+---------------------------------------------------------------------------
+Project: Urban Air Quality Pattern Discovery and Pollution Risk Analysis Using Data Mining
+Source: XKDR India Air Quality Database
+Study period: 2023-01-01 to 2024-12-31
+Study duration: 731 days
+Timestamp status: Verified
+Cities: Bengaluru, Chennai, Hyderabad
+Monitoring stations: 9
+Pollutants: PM2.5, PM10, NO2
+
+POLLUTANT UNITS
+---------------------------------------------------------------------------
+PM2.5: µg/m³
+PM10: µg/m³
+NO2: µg/m³
+
+MAIN MINING DATASET
+---------------------------------------------------------------------------
+Records: 5,251
+Features: 26
+Missing values: 0
+Duplicate station-date keys: 0
+
+COMPLETE CALENDAR DATASET
+---------------------------------------------------------------------------
+Records: 6,579
+Features: 44
+Valid station-days: 5,251
+Incomplete station-days: 1,328
+Main dataset retention: 79.81%
+Minimum valid hours per pollutant: 18
+
+CITY-WISE DISTRIBUTION
+---------------------------------------------------------------------------
+              calendar_records  valid_records  excluded_records  retention_percent
+project_city                                                                      
+Bengaluru                 2193           1708               485              77.88
+Chennai                   2193           1851               342              84.40
+Hyderabad                 2193           1692               501              77.15
+
+STATION-WISE DISTRIBUTION
+---------------------------------------------------------------------------
+                                                                     valid_days first_date  last_date  average_coverage  retention_percent
+project_city station_id station_name                                                                                                      
+Bengaluru    site_1553  Bapuji Nagar, Bengaluru - KSPCB                     612 2023-01-01 2024-12-31         98.801743              83.72
+             site_1558  Silk Board, Bengaluru - KSPCB                       527 2023-01-01 2024-12-31         97.688699              72.09
+             site_162   BTM Layout, Bengaluru - CPCB                        569 2023-01-01 2024-12-31         98.176626              77.84
+Chennai      site_288   Velachery Res. Area, Chennai - CPCB                 611 2023-01-01 2024-12-31         99.013457              83.58
+             site_306   Manali, Chennai - CPCB                              569 2023-01-01 2024-12-30         97.703085              77.84
+             site_5363  Perungudi, Chennai - TNPCB                          671 2023-01-01 2024-12-31         98.969200              91.79
+Hyderabad    site_199   Bollaram Industrial Area, Hyderabad - TSPCB         502 2023-01-01 2024-12-31         96.995352              68.67
+             site_251   ICRISAT Patancheru, Hyderabad - TSPCB               604 2023-01-01 2024-12-31         98.220199              82.63
+             site_262   Central University, Hyderabad - TSPCB               586 2023-01-01 2024-12-31         97.492416              80.16
+
+DAILY POLLUTANT DESCRIPTIVE STATISTICS
+---------------------------------------------------------------------------
+       pm25_mean  pm10_mean  no2_mean
+count   5251.000   5251.000  5251.000
+mean      31.590     73.695    19.054
+std       19.383     36.649    13.547
+min        2.342      8.600     0.286
+25%       17.786     44.888     9.102
+50%       27.625     68.438    16.144
+75%       41.411     96.903    24.618
+max      225.087    333.762   122.048
+
+DATA PREPROCESSING TECHNIQUES
+---------------------------------------------------------------------------
+1. API-based data acquisition.
+2. Data understanding and exploratory analysis.
+3. Missing-value and duplicate validation.
+4. IQR-based potential outlier identification.
+5. Many-to-one station metadata integration.
+6. Hourly-to-daily aggregation.
+7. Coverage-based daily validity assessment.
+8. Long-to-wide pivot transformation.
+9. Temporal feature extraction.
+10. Complete-case record selection.
+11. Domain-based feature selection.
+
+LIMITATIONS
+---------------------------------------------------------------------------
+1. Complete-case selection may introduce sampling bias.
+2. Missing daily values have not been imputed.
+3. Potential outliers are retained.
+4. Common seasonal categories may not fully capture city-specific monsoon patterns.
+5. Daily averages use available hourly readings.
+6. Minimum 75% coverage is a project-defined threshold.
+7. Timestamp convention: Verified.
+8. No AQI or health-risk labels have been generated.
+
+FINAL VALIDATION
+---------------------------------------------------------------------------
+Station-date uniqueness: PASSED
+Complete calendar validation: PASSED
+Reduced dataset consistency: PASSED
+Pollutant statistics validation: PASSED
+Station metadata validation: PASSED

@@ -1,0 +1,30 @@
+AIR QUALITY DATA QUALITY SUMMARY
+=================================================================
+Input file: C:\Users\kbhar\Downloads\KDD01\02_Raw_Data\all_cities_raw.csv
+Total rows: 426,262
+Total columns: 6
+
+MISSING / INVALID DATA
+-----------------------------------------------------------------
+Rows with invalid/missing timestamp: 0
+Rows with invalid/missing numeric value: 0
+Negative pollutant values: 0
+
+DUPLICATES
+-----------------------------------------------------------------
+Exact duplicate rows: 0
+Rows belonging to duplicate measurement keys: 0
+Duplicate measurement-key groups: 0
+
+POTENTIAL OUTLIERS
+-----------------------------------------------------------------
+Rows flagged by pollutant-wise IQR rule: 14,414
+Note: IQR flags are candidates for review, not automatic errors.
+Do not delete genuine high-pollution events solely because they are outliers.
+
+OUTPUT FILES
+-----------------------------------------------------------------
+column_quality_report.csv
+duplicate_key_report.csv
+outlier_report.csv
+data_quality_summary.txt

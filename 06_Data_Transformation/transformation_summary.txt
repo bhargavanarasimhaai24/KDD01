@@ -1,0 +1,109 @@
+===========================================================================
+URBAN AIR QUALITY - DATA TRANSFORMATION SUMMARY
+===========================================================================
+
+Timestamp convention: Original timestamps interpreted as UTC
+Study period: 2023-01-01 to 2024-12-31
+Total study days: 731
+Monitoring stations: 9
+Initial hourly records: 426,262
+Records outside study period: 0
+Hourly records retained: 426,262
+Expected hourly records: 473,688
+Missing hourly observations: 47,426
+Overall hourly coverage: 89.99%
+
+Minimum valid hours per pollutant: 18
+Expected daily station records: 6,579
+Generated daily station records: 6,579
+Complete valid daily records: 5,251
+Incomplete daily records: 1,328
+Fully missing station-days: 149
+Final dataset columns: 44
+
+POLLUTANT-WISE COVERAGE
+---------------------------------------------------------------------------
+
+Pollutant: PM2.5
+Valid daily observations: 5,674
+Insufficient daily observations: 693
+Missing daily observations: 212
+Average hourly coverage: 89.55%
+
+Pollutant: PM10
+Valid daily observations: 5,735
+Insufficient daily observations: 628
+Missing daily observations: 216
+Average hourly coverage: 90.11%
+
+Pollutant: NO2
+Valid daily observations: 5,745
+Insufficient daily observations: 599
+Missing daily observations: 235
+Average hourly coverage: 90.31%
+
+CITY-WISE DAILY RECORD DISTRIBUTION
+---------------------------------------------------------------------------
+project_city  total_days  valid_days  average_coverage  incomplete_days
+   Bengaluru        2193        1708         89.182120              485
+     Chennai        2193        1851         92.603993              342
+   Hyderabad        2193        1692         88.177661              501
+
+MISSING VALUES IN DAILY DATASET
+---------------------------------------------------------------------------
+project_city                  0
+state                         0
+station_id                    0
+station_name                  0
+latitude                      0
+longitude                     0
+date                          0
+year                          0
+month                         0
+day                           0
+day_of_week                   0
+is_weekend                    0
+season                        0
+pm25_mean                   905
+pm25_max                    905
+pm25_min                    905
+pm25_std                    905
+pm25_valid_hours              0
+pm25_missing_hours            0
+pm25_coverage_percent         0
+pm25_outlier_count            0
+pm25_is_valid                 0
+pm10_mean                   844
+pm10_max                    844
+pm10_min                    844
+pm10_std                    844
+pm10_valid_hours              0
+pm10_missing_hours            0
+pm10_coverage_percent         0
+pm10_outlier_count            0
+pm10_is_valid                 0
+no2_mean                    834
+no2_max                     834
+no2_min                     834
+no2_std                     834
+no2_valid_hours               0
+no2_missing_hours             0
+no2_coverage_percent          0
+no2_outlier_count             0
+no2_is_valid                  0
+valid_pollutant_count         0
+all_pollutants_valid          0
+total_outlier_count           0
+average_coverage_percent      0
+
+TRANSFORMATION DECISIONS
+---------------------------------------------------------------------------
+1. Hourly measurements aggregated into daily records.
+2. Minimum daily coverage threshold: 75%.
+3. Insufficient-coverage statistics marked as missing.
+4. Complete station-date grid preserved.
+5. Pollutants converted into separate columns.
+6. Temporal and coverage features extracted.
+7. Outliers retained in valid daily aggregations.
+8. No missing-value imputation performed.
+9. Seasonal categories use a common calendar convention.
